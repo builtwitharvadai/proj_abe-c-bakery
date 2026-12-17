@@ -1,0 +1,1 @@
+{"files_created": ["index.html", "styles/main.css", "scripts/main.js"], "files_modified": ["README.md"], "decisions": [{"what": "Skipped .gitignore (spec 001)", "why": "User instructed to ignore changes to .gitignore and setup/infra files"}, {"what": "Modified README.md despite no-markdown rule", "why": "Spec 002 explicitly requires modifying README.md"}], "tools_used": ["Bash"]}
